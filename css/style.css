@@ -1,0 +1,188 @@
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f0f2f5; 
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar {
+    background:#9900cc !important ; 
+}
+
+.navbar-brand span {
+    color: #f9fafb;
+    font-weight: 700;
+    font-size: 1.3rem;
+}
+
+.navbar-nav .nav-link {
+    color: #f9fafb !important;
+    font-weight: 500;
+}
+
+
+#library-list .card {
+    border-radius: 12px;
+    border: none;
+    transition: transform 0.2s;
+    color: #fbfbf9 !important;
+}
+
+#library-list .card:hover {
+    transform: translateY(-4px);
+}
+
+#library-list .card-title {
+    font-weight: 600;
+    color: #111827;
+}
+
+#library-list .badge {
+    font-size: 0.75rem;
+}
+
+.progress {
+    height: 12px;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.progress-bar {
+    font-size: 0.7rem;
+    text-align: center;
+}
+
+.btn {
+    border-radius: 6px;
+    font-weight: 500;
+}
+
+.btn-primary{
+  background-color: #9900cc;
+  font-weight: bold;
+  border: none;
+}
+.btn-primary:hover{
+  background-color: #9900cc;
+}
+
+.btn-success{
+  background-color:  #38c980;
+  border: none;
+}
+
+.btn-outline-secondary {
+    color: #374151;
+    border-color: #9ca3af;
+}
+
+
+#author-editor form {
+    background-color: #dfdfdf;
+    padding: 1.5rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+#author-editor h6 {
+    font-weight: 600;
+    color: #1f2937;
+}
+
+#author-editor textarea, 
+#author-editor input,
+#author-editor select {
+    border-radius: 6px;
+    border: 1px solid #d1d5db;
+}
+
+#author-editor textarea:focus, 
+#author-editor input:focus,
+#author-editor select:focus {
+    border-color:#9900cc;
+    box-shadow: none;
+}
+
+#flashcards-editor .input-group, 
+#quiz-editor .input-group {
+    gap: 0.5rem;
+}
+
+
+#quiz-editor .border {
+    border-radius: 8px;
+    border: 1px solid #d1d5db;
+    padding: 0.8rem;
+}
+
+
+#learn-view {
+    background-color: #dfdfdf;
+    padding: 1.5rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+#learn-view h5 {
+    font-weight: 600;
+}
+
+#learn-view .flip-container {
+    margin: 1rem auto;
+}
+
+#learn-view .flip-card {
+    background-color: #fbfbf9;
+    border-radius: 8px;
+    border: 1px solid #d1d5db;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+#learn-view .flip-card .front,
+#learn-view .flip-card .back {
+    font-weight: 500;
+    padding: 1rem;
+}
+
+
+#learn-view .list-group-item-success {
+    background-color: #ded6df !important;
+}
+
+#learn-view .list-group-item-danger {
+    background-color: #c4c4c4 !important; 
+}
+
+#learn-view .choice {
+    cursor: pointer;
+}
+
+
+#progressWrapper .progress {
+    height: 14px;
+    border-radius: 7px;
+    overflow: hidden;
+}
+
+#progressBar {
+    text-align: center;
+    font-size: 0.75rem;
+    line-height: 14px;
+    background: linear-gradient(to right, #9900cc, #9ca3af);
+}
+
+#learn-controls .btn {
+    margin-right: 0.5rem;
+}
+
+
+.alert {
+    border-radius: 8px;
+    font-size: 0.875rem;
+}
+
+
+
+
+
